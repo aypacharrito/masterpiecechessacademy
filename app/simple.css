@@ -32,14 +32,13 @@
   margin-top: 0;
   min-height: 44px;
   color: #ffe0a6;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 800;
-  border-bottom: 1px solid #ffe0a6;
 }
-.hero-cta:hover { color: #fff5de; border-color: #fff5de; }
+.hero-cta:hover { color: #fff5de; }
 .form-card.form-card--simple {
   background: #fffefc;
-  border: 1px solid #f0e8e0;
+  border: 0;
   border-radius: 22px;
   padding: clamp(24px, 3vw, 36px);
   box-shadow: 0 16px 52px #0618324d;
@@ -47,7 +46,7 @@
 }
 .form-card.form-card--simple::before { display: none; }
 .simple-form-heading h2 {
-  font-family: 'Fraunces', Georgia, serif;
+  font-family: var(--font-display), Georgia, serif;
   font-weight: 600;
   font-size: clamp(29px, 3vw, 37px);
   line-height: 1.18;
@@ -66,7 +65,7 @@
   gap: 14px 12px;
 }
 .simple-span-full { grid-column: 1 / -1; }
-.form-card--simple .field-label { gap: 6px; font-size: 12px; line-height: 1.4; }
+.form-card--simple .field-label { gap: 6px; font-size: 14px; line-height: 1.4; }
 .form-card--simple .field-label input,
 .form-card--simple .field-label select,
 .form-card--simple .field-label textarea {
@@ -80,8 +79,8 @@
 .form-card--simple .simple-submit {
   margin-top: 19px;
   min-width: 165px;
-  min-height: 50px;
-  font-size: 13px;
+  min-height: 52px;
+  font-size: 16px;
 }
 .form-card--simple .form-error a { text-decoration: underline; margin-left: 6px; }
 .form-card.form-card--simple.simple-success {
@@ -111,7 +110,7 @@
 .simple-success p { line-height: 1.6; margin: 0 0 8px; }
 html[data-theme='dark'] .form-card.form-card--simple {
   background: #1b2940;
-  border-color: #455a79;
+ 
   color: #f2f6ff;
 }
 html[data-theme='dark'] .simple-form-heading h2,
@@ -122,7 +121,6 @@ html[data-theme='dark'] .form-card--simple .field-label select,
 html[data-theme='dark'] .form-card--simple .field-label textarea {
   background-color: #111c2e;
   color: #f4f7ff;
-  border-color: #5b6e8a;
 }
 @media (max-width: 1000px) {
   .landing--simple .hero-grid.hero-grid--simple {
@@ -168,7 +166,6 @@ html[data-theme='dark'] .form-card--simple .field-label textarea {
 .landing--minimal .form-card.form-card--simple { padding-block: clamp(25px, 3vw, 38px); }
 .landing--minimal .form-card--simple .simple-form { margin: 0; }
 .landing--minimal .form-card--simple .simple-fields { row-gap: 18px; }
-.landing--minimal .form-card--simple .field-label { font-size: 13px; }
 .landing--minimal .form-card--simple .field-label input { min-height: 52px; }
 .landing--minimal .simple-consent { margin-top: 25px; }
 .landing--minimal .form-card--simple .simple-submit { width: 100%; }

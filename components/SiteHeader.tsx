@@ -13,7 +13,6 @@ export default function SiteHeader({ interior = false }: { interior?: boolean })
         <Link className="nav-link" href={interior ? '/' : '/academy'}>
           {interior ? 'Enroll now' : 'Our academy'} <span aria-hidden="true">↗</span>
         </Link>
-        <span className="nav-divider" aria-hidden="true" />
         <SocialLinks />
         <ThemeToggle />
       </nav>
