@@ -29,12 +29,11 @@ export default function Academy() {
       <section className="academy-section gallery-section">
         <span className="eyebrow eyebrow--dark">LIFE AT THE ACADEMY</span>
         <h2>Good moves. <em>Great memories.</em></h2>
-        <div className="photo-grid">{gallery.map((im, i) => <div className="photo" key={im.src}>
+        <div className="photo-grid">{gallery.map(im => <div className="photo" key={im.src}>
           {/* Original photos remain linked to the academy CDN pending owner approval to host local copies. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={im.src} alt={im.alt} loading="lazy" /><span>{String(i + 1).padStart(2,'0')}</span>
+          <img src={im.src} alt={im.alt} loading="lazy" decoding="async" />
         </div>)}</div>
-        <p className="source-note">Gallery images currently reference the academy&apos;s existing public website. Confirm image rights and migrate approved photos before launch. Some HEIC images may not display in every browser.</p>
       </section>
       <section className="academy-section">
         <span className="eyebrow eyebrow--dark">MEET YOUR TEAM</span>

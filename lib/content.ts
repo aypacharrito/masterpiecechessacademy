@@ -9,11 +9,11 @@ export const academy = {
   source: 'https://masterpiecechessacademy.com',
 };
 export const gallery = [
-  { src: 'https://masterpiecechessacademy.com/cdn/shop/files/IMG_1620.jpg?v=1753592537&width=3840', alt: 'Children practicing chess in an academy classroom' },
-  { src: 'https://masterpiecechessacademy.com/cdn/shop/files/IMG_0129.heic?v=1753593720&width=3840', alt: 'Students participating in a chess program' },
-  { src: 'https://masterpiecechessacademy.com/cdn/shop/files/IMG_0647_1.jpg?v=1753592760&width=3840', alt: 'Chess event with players and spectators' },
-  { src: 'https://masterpiecechessacademy.com/cdn/shop/files/B_N.jpg?v=1733116358&width=3840', alt: 'Chess community event at a bookstore' },
-  { src: 'https://masterpiecechessacademy.com/cdn/shop/files/IMG_1511.heic?v=1753593081&width=3840', alt: 'Coach instructing chess students' },
+  { src: 'https://masterpiecechessacademy.com/cdn/shop/files/IMG_1620.jpg?v=1753592537&width=1200', alt: 'Children practicing chess in an academy classroom' },
+  { src: 'https://masterpiecechessacademy.com/cdn/shop/files/IMG_0129.heic?v=1753593720&width=1200', alt: 'Students participating in a chess program' },
+  { src: 'https://masterpiecechessacademy.com/cdn/shop/files/IMG_0647_1.jpg?v=1753592760&width=1200', alt: 'Chess event with players and spectators' },
+  { src: 'https://masterpiecechessacademy.com/cdn/shop/files/B_N.jpg?v=1733116358&width=1200', alt: 'Chess community event at a bookstore' },
+  { src: 'https://masterpiecechessacademy.com/cdn/shop/files/IMG_1511.heic?v=1753593081&width=1200', alt: 'Coach instructing chess students' },
 ];
 export const coaches = [
   { name: 'Tim Abadilla', role: 'Founder & Head Coach', bio: 'Competitive player and coach since 2017, with teaching experience in 30 schools and thousands of students.' },
